@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aksara Sunda & Papan Latihan - Portofolio Sunda</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Noto Sans Sundanese agar karakter Aksara Sunda tampil sempurna di semua browser -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sundanese:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .section-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #1b3b2b;
+            margin: 25px 0 8px;
+        }
+        .badge-num {
+            background: #f4d35e;
+            color: #1b3b2b;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+        }
+        .aksara-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(85px, 1fr));
+            gap: 10px;
+            margin: 12px 0 20px;
+        }
+        .aksara-btn {
+            background: #fdfbf7;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 12px 6px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            user-select: none;
+        }
+        .aksara-btn:hover {
+            border-color: #1b3b2b;
+            background: #fef9c3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+        .aksara-btn:active {
+            transform: scale(0.95);
+        }
+        .sunda-char {
+            font-family: 'Noto Sans Sundanese', sans-serif;
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: #1b3b2b;
+            line-height: 1.3;
+        }
+        .latin-char {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-top: 4px;
+            font-weight: 600;
+        }
+
+        /* Layout Bawah: Angka Sunda & Papan Latihan */
+        .bottom-split {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        .panel-box {
+            background: #fdfbf7;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 18px;
+        }
+        .papan-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .btn-clear {
+            background: none;
+            border: none;
+            color: #dc2626;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+        .btn-clear:hover {
+            text-decoration: underline;
+        }
+        .papan-layar {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            min-height: 65px;
+            padding: 12px 15px;
+            font-family: 'Noto Sans Sundanese', sans-serif;
+            font-size: 1.9rem;
+            color: #1b3b2b;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            word-wrap: break-word;
+        }
+        .papan-controls {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .btn-mini {
+            background: #1b3b2b;
+            color: #fff;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+        .btn-mini:hover {
+            background: #2b533d;
+        }
+        .catatan-textarea {
+            width: 100%;
+            min-height: 85px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 10px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            resize: vertical;
+        }
+        .info-huruf-box {
+            background: #f0fdf4;
+            border-left: 4px solid #1b3b2b;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .bottom-split {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR ATAS -->
+   <!-- NAVBAR ATAS TERBARU (SUDAH ADA SUB-MENU CATETAN AKSARA SUNDA) -->
+    <!-- NAVBAR ATAS TERBARU (KELAS 10 & KELAS 11: CARPON + BIOGRAFI) -->
+    <header class="navbar">
+        <a href="home.html" class="brand">🌿 Portofolio Sunda</a>
+        <ul class="nav-menu">
+            <li><a href="home.html">🏠 BERANDA</a></li>
+            <li>
+                <a href="X.html">📁 KELAS 10 ▾</a>
+                <ul class="dropdown">
+                    <li>
+                        <a href="SAJAK.html">📄 SAJAK ▸</a>
+                        <ul class="sub-dropdown">
+                            <li><a href="catetan sajak.html">CATETAN</a></li>
+                            <li><a href="tugas sajak.html">TUGAS</a></li>
+                            <li><a href="video dramatisasi sajak.html">VIDEO DRAMATISASI</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="BIANTARA.html">📄 BIANTARA ▸</a>
+                        <ul class="sub-dropdown">
+                            <li><a href="catetan biantara.html">CATETAN</a></li>
+                            <li>
+                                <a href="tugas biantara.html">TUGAS ▸</a>
+                                <ul class="sub-dropdown">
+                                    <li><a href="video biantara.html">VIDEO BIANTARA</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="video tugas akhir X.html">🎬 VIDEO TUGAS AKHIR</a></li>
+                    <li>
+                        <a href="aksara sunda.html">✍️ AKSARA SUNDA ▸</a>
+                        <ul class="sub-dropdown">
+                            <li><a href="catetan aksara sunda.html">CATETAN</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="DONGENG.html">📖 DONGENG ▸</a>
+                        <ul class="sub-dropdown">
+                            <li><a href="materi dongeng.html">MATERI/NYATET</a></li>
+                            <li><a href="ngadongeng.html">NGADONGENG</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="XI.html">📁 KELAS 11 ▾</a>
+                <ul class="dropdown">
+                    <li>
+                        <a href="carpon.html">📄 CARITA PONDOK ▸</a>
+                        <ul class="sub-dropdown">
+                            <li><a href="catetan carpon.html">CATETAN CARPON</a></li>
+                            <li><a href="analisis carpon.html">ANALISIS CARPON</a></li>
+                            <li><a href="carpon pribadi.html">CARPON PRIBADI</a></li>
+                            <li><a href="drama.html">DRAMA</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="BIOGRAFI.html">👤 BIOGRAFI ▸</a>
+                        <ul class="sub-dropdown">
+                            <li><a href="catetan biografi.html">CATETAN BIOGRAFI</a></li>
+                            <li><a href="transkrip.html">TRANSKRIP</a></li>
+                            <li><a href="poster biografi.html">POSTER BIOGRAFI</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main>
+        <div class="card">
+            <h1>✍️ Aksara Sunda & Papan Latihan Interaktif</h1>
+            <p>Klik salah sahiji aksara di handap ieu pikeun ningali catetanana sakaligus nambahkeun aksara kana papan latihan nulis!</p>
+
+            <!-- 1. AKSARA SWARA (VOKAL MANDIRI - 7 AKSARA) -->
+            <div class="section-badge"><span class="badge-num">1</span> Aksara Swara (Vokal Mandiri – 7 Aksara)</div>
+            <div class="aksara-grid" id="gridSwara"></div>
+
+            <!-- 2. AKSARA NGALAGENA (KONSONAN DASAR - 23 AKSARA) -->
+            <div class="section-badge"><span class="badge-num">2</span> Aksara Ngalagena (Konsonan Dasar – 23 Aksara)</div>
+            <p style="font-size: 0.9rem; margin-bottom: 5px;">Klik salah sahiji aksara di handap pikeun nambahkeun kana papan latihan nulis Aksara Sunda!</p>
+            <div class="aksara-grid" id="gridNgalagena"></div>
+
+            <!-- BAGIAN BAWAH: ANGKA SUNDA & PAPAN LATIHAN -->
+            <div class="bottom-split">
+                <!-- 3. ANGKA SUNDA (0 - 9) -->
+                <div class="panel-box">
+                    <div class="section-badge" style="margin-top: 0;"><span class="badge-num">3</span> Angka Sunda (0 – 9)</div>
+                    <div class="aksara-grid" style="grid-template-columns: repeat(5, 1fr);" id="gridAngka"></div>
+                </div>
+
+                <!-- PAPAN LATIHAN & CATETAN -->
+                <div class="panel-box">
+                    <div class="papan-header">
+                        <strong style="color: #1b3b2b;">⌨️ Papan Latihan & Catetan Aksara</strong>
+                        <button class="btn-clear" onclick="hapusPapan()">Hapus Papan</button>
+                    </div>
+                    
+                    <div class="papan-layar" id="papanLayar">ᮃᮊ᮪ᮞᮛ ᮞᮥᮔ᮪ᮓ</div>
+                    
+                    <div class="papan-controls">
+                        <button class="btn-mini" onclick="tambahSpasi()">+ Spasi</button>
+                        <button class="btn-mini" onclick="hapusSatu()">⌫ Hapus 1</button>
+                    </div>
+
+                    <textarea class="catatan-textarea" placeholder="Tulis catetan ngeunaan rarangken (panghulu, panyuku, panéléng, pamaéh, jsb.) di dieu..."></textarea>
+
+                    <div class="info-huruf-box" id="infoHuruf">
+                        <strong>📌 Catetan Aksara Dipilih:</strong> Klik salah sahiji aksara di luhur pikeun maca kateranganana.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+     <!-- FOOTER DENGAN LINK IG -->
+    <footer>
+        Follow & Kepokeun Instagram abdi di: 
+        <a href="https://www.instagram.com/129bi_" target="_blank">@129bi_</a>
+    </footer>
+
+    <!-- JAVASCRIPT DATA LENGKAP AKSARA SUNDA -->
+    <script>
+        const dataSwara = [
+            { char: 'ᮃ', latin: 'a', ket: 'Aksara Swara [a]: Dipaké pikeun sora vokal "a" mandiri di awal kecap (conto: Abdi).' },
+            { char: 'ᮄ', latin: 'i', ket: 'Aksara Swara [i]: Dipaké pikeun sora vokal "i" mandiri di awal kecap (conto: Indung).' },
+            { char: 'ᮅ', latin: 'u', ket: 'Aksara Swara [u]: Dipaké pikeun sora vokal "u" mandiri di awal kecap (conto: Urang).' },
+            { char: 'ᮆ', latin: 'é', ket: 'Aksara Swara [é]: Dipaké pikeun sora vokal "é" taling mandiri (conto: Éndah).' },
+            { char: 'ᮇ', latin: 'o', ket: 'Aksara Swara [o]: Dipaké pikeun sora vokal "o" mandiri (conto: Oray).' },
+            { char: 'ᮈ', latin: 'e', ket: 'Aksara Swara [e]: Dipaké pikeun sora vokal "e" pepet mandiri (conto: Emas).' },
+            { char: 'ᮉ', latin: 'eu', ket: 'Aksara Swara [eu]: Dipaké pikeun sora vokal has Sunda "eu" mandiri (conto: Eunteung).' }
+        ];
+
+        const dataNgalagena = [
+            { char: 'ᮊ', latin: 'ka', ket: 'Aksara Ngalagena [ka]: Konsonan dasar "ka" (conto: Kembang).' },
+            { char: 'ᮌ', latin: 'ga', ket: 'Aksara Ngalagena [ga]: Konsonan dasar "ga" (conto: Gajah).' },
+            { char: 'ᮍ', latin: 'nga', ket: 'Aksara Ngalagena [nga]: Konsonan nasal "nga" (conto: Ngariung).' },
+            { char: 'ᮎ', latin: 'ca', ket: 'Aksara Ngalagena [ca]: Konsonan dasar "ca" (conto: Cai).' },
+            { char: 'ᮏ', latin: 'ja', ket: 'Aksara Ngalagena [ja]: Konsonan dasar "ja" (conto: Jalan).' },
+            { char: 'ᮑ', latin: 'nya', ket: 'Aksara Ngalagena [nya]: Konsonan nasal "nya" (conto: Nyiru).' },
+            { char: 'ᮒ', latin: 'ta', ket: 'Aksara Ngalagena [ta]: Konsonan dasar "ta" (conto: Taneuh).' },
+            { char: 'ᮓ', latin: 'da', ket: 'Aksara Ngalagena [da]: Konsonan dasar "da" (conto: Dagang).' },
+            { char: 'ᮔ', latin: 'na', ket: 'Aksara Ngalagena [na]: Konsonan dasar "na" (conto: Nagara).' },
+            { char: 'ᮕ', latin: 'pa', ket: 'Aksara Ngalagena [pa]: Konsonan dasar "pa" (conto: Panon).' },
+            { char: 'ᮘ', latin: 'ba', ket: 'Aksara Ngalagena [ba]: Konsonan dasar "ba" (conto: Bandung).' },
+            { char: 'ᮙ', latin: 'ma', ket: 'Aksara Ngalagena [ma]: Konsonan dasar "ma" (conto: Manuk).' },
+            { char: 'ᮚ', latin: 'ya', ket: 'Aksara Ngalagena [ya]: Konsonan dasar "ya" (conto: Yakin).' },
+            { char: 'ᮛ', latin: 'ra', ket: 'Aksara Ngalagena [ra]: Konsonan dasar "ra" (conto: Rahayat).' },
+            { char: 'ᮜ', latin: 'la', ket: 'Aksara Ngalagena [la]: Konsonan dasar "la" (conto: Lembur).' },
+            { char: 'ᮝ', latin: 'wa', ket: 'Aksara Ngalagena [wa]: Konsonan dasar "wa" (conto: Walungan).' },
+            { char: 'ᮞ', latin: 'sa', ket: 'Aksara Ngalagena [sa]: Konsonan dasar "sa" (conto: Sunda).' },
+            { char: 'ᮠ', latin: 'ha', ket: 'Aksara Ngalagena [ha]: Konsonan dasar "ha" (conto: Hujan).' },
+            { char: 'ᮖ', latin: 'fa', ket: 'Aksara Ngalagena Serapan [fa]: Kanggo kecap serapan (conto: Fakultas).' },
+            { char: 'ᮋ', latin: 'qa', ket: 'Aksara Ngalagena Serapan [qa]: Kanggo kecap serapan (conto: Quran).' },
+            { char: 'ᮗ', latin: 'va', ket: 'Aksara Ngalagena Serapan [va]: Kanggo kecap serapan (conto: Vitamin).' },
+            { char: 'ᮟ', latin: 'xa', ket: 'Aksara Ngalagena Serapan [xa]: Kanggo kecap serapan (conto: Xénon).' },
+            { char: 'ᮐ', latin: 'za', ket: 'Aksara Ngalagena Serapan [za]: Kanggo kecap serapan (conto: Zakat).' }
+        ];
+
+        const dataAngka = [
+            { char: '᮱', latin: '1', ket: 'Angka Sunda 1 (Hiji)' },
+            { char: '᮲', latin: '2', ket: 'Angka Sunda 2 (Dua)' },
+            { char: '᮳', latin: '3', ket: 'Angka Sunda 3 (Tilu)' },
+            { char: '᮴', latin: '4', ket: 'Angka Sunda 4 (Opat)' },
+            { char: '᮵', latin: '5', ket: 'Angka Sunda 5 (Lima)' },
+            { char: '᮶', latin: '6', ket: 'Angka Sunda 6 (Genep)' },
+            { char: '᮷', latin: '7', ket: 'Angka Sunda 7 (Tujuh)' },
+            { char: '᮸', latin: '8', ket: 'Angka Sunda 8 (Dalapan)' },
+            { char: '᮹', latin: '9', ket: 'Angka Sunda 9 (Salapan)' },
+            { char: '᮰', latin: '0', ket: 'Angka Sunda 0 (Enol)' }
+        ];
+
+        function renderGrid(data, elementId) {
+            const container = document.getElementById(elementId);
+            data.forEach(item => {
+                const btn = document.createElement('div');
+                btn.className = 'aksara-btn';
+                btn.innerHTML = `<div class="sunda-char">${item.char}</div><div class="latin-char">${item.latin}</div>`;
+                btn.onclick = () => klikAksara(item);
+                container.appendChild(btn);
+            });
+        }
+
+        function klikAksara(item) {
+            const papan = document.getElementById('papanLayar');
+            papan.innerText += item.char;
+            document.getElementById('infoHuruf').innerHTML = `<strong>📌 Catetan (${item.char} / ${item.latin}):</strong> ${item.ket}`;
+        }
+
+        function hapusPapan() {
+            document.getElementById('papanLayar').innerText = '';
+        }
+
+        function tambahSpasi() {
+            document.getElementById('papanLayar').innerText += ' ';
+        }
+
+        function hapusSatu() {
+            const papan = document.getElementById('papanLayar');
+            const chars = Array.from(papan.innerText);
+            chars.pop();
+            papan.innerText = chars.join('');
+        }
+
+        // Jalankan render saat halaman dibuka
+        renderGrid(dataSwara, 'gridSwara');
+        renderGrid(dataNgalagena, 'gridNgalagena');
+        renderGrid(dataAngka, 'gridAngka');
+    </script>
+</body>
+</html>
